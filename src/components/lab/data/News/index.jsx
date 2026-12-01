@@ -3,6 +3,11 @@
 
 export const NEWS = [
   {
+    date: "November 2026",
+    title: '"The Spectral Structure of Latent Treatment Effects" has been accepted to AAAI 2027!',
+    description: "Congratulations to Hamza Virk!",
+  },
+  {
     date: "September 2026",
     title: "Mateusz Gajewski joins the CEDAR Lab as a visiting Fulbright Scholar from Poznań University in Poland.",
     description: "Welcome to the group!",

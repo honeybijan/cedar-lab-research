@@ -4,6 +4,14 @@
 
 export const PUBLICATIONS = [
   {
+    title: "The Spectral Structure of Latent Treatment Effects",
+    authors: "Hamza Virk, Bijan Mazaheri, Yihren Wu",
+    venue: "AAAI",
+    year: 2027,
+    url: "https://arxiv.org/abs/2607.10926",
+    paper: "https://arxiv.org/abs/2607.10926",
+  },
+  {
     title: "Causal Discovery from Unseen Environments",
     authors: "Sophia Xiao, Bijan Mazaheri",
     venue: "NeurIPS",
@@ -125,14 +133,6 @@ export const PUBLICATIONS = [
 // To add a preprint, add a new entry to the PREPRINTS array below.
 
 export const PREPRINTS = [
-  {
-    title: "The Spectral Structure of Latent Treatment Effects",
-    authors: "Hamza Virk, Bijan Mazaheri, Yihren Wu",
-    venue: "arXiv: 2607.10926",
-    year: 2026,
-    url: "https://arxiv.org/abs/2607.10926",
-    paper: "https://arxiv.org/abs/2607.10926",
-  },
   {
     title: "Estimating Aleatoric Uncertainty in the Causal Treatment Effect",
     authors: "Liyuan Xu, Bijan Mazaheri",
